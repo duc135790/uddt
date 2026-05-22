@@ -24,7 +24,6 @@
         <activity android:name=".HomeActivity"/>
         <activity android:name=".FoodDetailActivity"/>
         <activity android:name=".PaymentActivity"/>
-        <activity android:name=".EditProfileActivity"/>
 
     </application>
 </manifest>

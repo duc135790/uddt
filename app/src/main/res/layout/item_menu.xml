@@ -7,13 +7,11 @@
     android:layout_margin="6dp"
     app:cardCornerRadius="8dp"
     app:cardElevation="3dp">
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:padding="12dp">
-
         <ImageView
             android:id="@+id/iv_food"
             android:layout_width="64dp"
@@ -21,20 +19,17 @@
             android:scaleType="centerCrop"
             android:src="@drawable/food_default"
             android:layout_marginEnd="12dp"/>
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
             android:gravity="center_vertical">
-
             <TextView android:id="@+id/tv_name"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textSize="16sp"
                 android:textStyle="bold"
                 android:textColor="#212121"/>
-
             <TextView android:id="@+id/tv_price"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -42,16 +37,12 @@
                 android:textColor="#FF5722"
                 android:textStyle="bold"
                 android:layout_marginTop="2dp"/>
-
             <TextView android:id="@+id/tv_desc"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:textSize="12sp"
                 android:textColor="#888888"
                 android:layout_marginTop="2dp"/>
-
         </LinearLayout>
-
     </LinearLayout>
-
 </androidx.cardview.widget.CardView>

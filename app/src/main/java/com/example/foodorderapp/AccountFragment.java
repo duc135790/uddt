@@ -18,13 +18,10 @@ public class AccountFragment extends Fragment {
         SharedPreferences prefs = requireActivity().getSharedPreferences("user_prefs", Context.MODE_PRIVATE);
         TextView tvFullname = view.findViewById(R.id.tv_fullname);
         TextView tvUsername = view.findViewById(R.id.tv_username);
-        Button btnEdit      = view.findViewById(R.id.btn_edit_profile);
         Button btnLogout    = view.findViewById(R.id.btn_logout);
+
         tvFullname.setText(prefs.getString("fullname", ""));
         tvUsername.setText("@" + prefs.getString("username", ""));
-        btnEdit.setOnClickListener(v ->
-                startActivity(new Intent(requireContext(), EditProfileActivity.class))
-        );
         btnLogout.setOnClickListener(v -> {
             prefs.edit().clear().apply();
             CartManager.getInstance().clear();
@@ -37,8 +34,10 @@ public class AccountFragment extends Fragment {
     public void onResume() {
         super.onResume();
         SharedPreferences prefs = requireActivity().getSharedPreferences("user_prefs", Context.MODE_PRIVATE);
-        TextView tvFullname = getView().findViewById(R.id.tv_fullname);
-        TextView tvUsername = getView().findViewById(R.id.tv_username);
+        View v = getView();
+        if (v == null) return;
+        TextView tvFullname = v.findViewById(R.id.tv_fullname);
+        TextView tvUsername = v.findViewById(R.id.tv_username);
         if (tvFullname != null) tvFullname.setText(prefs.getString("fullname", ""));
         if (tvUsername != null) tvUsername.setText("@" + prefs.getString("username", ""));
     }

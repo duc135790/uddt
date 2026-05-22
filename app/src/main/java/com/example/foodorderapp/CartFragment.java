@@ -27,7 +27,7 @@ public class CartFragment extends Fragment {
         loadCart();
         btnOrder.setOnClickListener(v -> {
             if (CartManager.getInstance().getCount() == 0) {
-                Toast.makeText(requireContext(), "Giỏ hàng trống!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(requireContext(), "Giỏ hàng trống", Toast.LENGTH_SHORT).show();
                 return;
             }
             startActivity(new Intent(requireContext(), PaymentActivity.class));
@@ -45,7 +45,6 @@ public class CartFragment extends Fragment {
                     convertView = LayoutInflater.from(getContext()).inflate(R.layout.item_cart, parent, false);
                 CartItem ci = cartItems.get(position);
                 MenuItemApi item = ci.getMenuItemApi();
-
                 TextView tvName  = convertView.findViewById(R.id.tv_name);
                 TextView tvPrice = convertView.findViewById(R.id.tv_price);
                 TextView tvNote  = convertView.findViewById(R.id.tv_note);

@@ -56,7 +56,6 @@ public class HomeFragment extends Fragment {
             startActivity(intent);
         });
     }
-
     private void setupBanner(View view) {
         int[] bannerImages = {
                 R.drawable.banner1,

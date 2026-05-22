@@ -9,7 +9,6 @@ public class HomeActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_home);
         BottomNavigationView bottomNav = findViewById(R.id.bottom_nav);
-        // Mặc định load HomeFragment
         loadFragment(new HomeFragment());
         bottomNav.setOnItemSelectedListener(item -> {
             Fragment fragment;

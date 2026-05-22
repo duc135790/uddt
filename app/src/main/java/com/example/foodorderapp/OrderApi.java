@@ -1,7 +1,5 @@
 package com.example.foodorderapp;
-
 import com.google.gson.annotations.SerializedName;
-
 public class OrderApi {
     private int id;
     private String username;

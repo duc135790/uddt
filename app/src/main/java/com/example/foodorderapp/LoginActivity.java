@@ -60,7 +60,6 @@ public class LoginActivity extends AppCompatActivity {
                         Toast.makeText(LoginActivity.this, "Sai tài khoản hoặc mật khẩu!", Toast.LENGTH_SHORT).show();
                     }
                 }
-
                 @Override
                 public void onFailure(Call<ApiResponse<UserApi>> call, Throwable t) {
                     btnLogin.setEnabled(true);
@@ -74,7 +73,6 @@ public class LoginActivity extends AppCompatActivity {
                 startActivity(new Intent(this, RegisterActivity.class))
         );
     }
-
     private void goToMain() {
         startActivity(new Intent(this, HomeActivity.class));
         finish();

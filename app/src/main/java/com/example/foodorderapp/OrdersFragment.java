@@ -1,5 +1,4 @@
 package com.example.foodorderapp;
-
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.Bundle;
@@ -15,14 +14,11 @@ import java.util.HashMap;
 import retrofit2.Call;
 import retrofit2.Callback;
 import retrofit2.Response;
-
 public class OrdersFragment extends Fragment {
-
     @Override
     public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
         return inflater.inflate(R.layout.fragment_orders, container, false);
     }
-
     @Override
     public void onViewCreated(@NonNull View view, Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
@@ -31,7 +27,6 @@ public class OrdersFragment extends Fragment {
         ListView lvOrders = view.findViewById(R.id.lv_orders);
         ApiService apiService = ApiClient.getClient().create(ApiService.class);
         NumberFormat fmt = NumberFormat.getInstance(new Locale("vi", "VN"));
-
         apiService.getOrders(username).enqueue(new Callback<ApiResponse<List<OrderApi>>>() {
             @Override
             public void onResponse(Call<ApiResponse<List<OrderApi>>> call,

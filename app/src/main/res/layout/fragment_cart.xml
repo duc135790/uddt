@@ -4,13 +4,11 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="#F5F5F5">
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="#FF5722"
         android:padding="16dp">
-
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -18,9 +16,7 @@
             android:textColor="#FFFFFF"
             android:textSize="20sp"
             android:textStyle="bold"/>
-
     </LinearLayout>
-
     <ListView
         android:id="@+id/lv_cart"
         android:layout_width="match_parent"
@@ -28,7 +24,6 @@
         android:layout_weight="1"
         android:divider="#EEEEEE"
         android:dividerHeight="1dp"/>
-
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -36,13 +31,11 @@
         android:background="#FFFFFF"
         android:padding="16dp"
         android:elevation="8dp">
-
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
             android:layout_marginBottom="12dp">
-
             <TextView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
@@ -51,7 +44,6 @@
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:textColor="#212121"/>
-
             <TextView
                 android:id="@+id/tv_total"
                 android:layout_width="wrap_content"
@@ -60,9 +52,7 @@
                 android:textSize="18sp"
                 android:textStyle="bold"
                 android:textColor="#FF5722"/>
-
         </LinearLayout>
-
         <Button
             android:id="@+id/btn_order"
             android:layout_width="match_parent"
@@ -71,7 +61,5 @@
             android:textColor="#FFFFFF"
             android:textSize="16sp"
             android:backgroundTint="#FF5722"/>
-
     </LinearLayout>
-
 </LinearLayout>
