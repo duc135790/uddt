@@ -24,7 +24,6 @@ public class LoginActivity extends AppCompatActivity {
         Button btnLogin = findViewById(R.id.btn_login);
         TextView tvRegister = findViewById(R.id.tv_register);
         apiService = ApiClient.getClient().create(ApiService.class);
-        // Kiểm tra đã login chưa
         SharedPreferences prefs = getSharedPreferences("user_prefs", MODE_PRIVATE);
         if (prefs.contains("username")) {
             goToMain();
@@ -52,7 +51,6 @@ public class LoginActivity extends AppCompatActivity {
                         prefs.edit()
                                 .putString("username", user.getUsername())
                                 .putString("fullname", user.getFullname())
-                                .putString("role", user.getRole())
                                 .apply();
                         Toast.makeText(LoginActivity.this, "Đăng nhập thành công!", Toast.LENGTH_SHORT).show();
                         goToMain();
@@ -68,7 +66,6 @@ public class LoginActivity extends AppCompatActivity {
                 }
             });
         });
-
         tvRegister.setOnClickListener(v ->
                 startActivity(new Intent(this, RegisterActivity.class))
         );

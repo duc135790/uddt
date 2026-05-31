@@ -19,7 +19,6 @@ public class AccountFragment extends Fragment {
         TextView tvFullname = view.findViewById(R.id.tv_fullname);
         TextView tvUsername = view.findViewById(R.id.tv_username);
         Button btnLogout    = view.findViewById(R.id.btn_logout);
-
         tvFullname.setText(prefs.getString("fullname", ""));
         tvUsername.setText("@" + prefs.getString("username", ""));
         btnLogout.setOnClickListener(v -> {

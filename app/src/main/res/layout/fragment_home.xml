@@ -38,12 +38,14 @@
             android:background="#FFFFFF"
             android:orientation="horizontal"
             android:gravity="center_vertical">
+
             <ImageView
                 android:layout_width="44dp"
                 android:layout_height="44dp"
-                android:src="@android:drawable/ic_menu_search"
+                android:padding="10dp"
                 android:scaleType="center"
-                android:padding="10dp"/>
+                android:src="@android:drawable/ic_menu_search" />
+
             <EditText
                 android:id="@+id/et_search"
                 android:layout_width="0dp"
@@ -54,34 +56,43 @@
                 android:textSize="14sp"
                 android:inputType="text"
                 android:imeOptions="actionSearch"/>
+
         </LinearLayout>
+
     </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ViewFlipper
+            android:id="@+id/view_flipper"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_margin="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:text="Thực đơn hôm nay"
+            android:textColor="#212121"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ListView
+            android:id="@+id/lv_menu"
+            android:layout_width="match_parent"
+            android:layout_height="600dp"
+            android:divider="#EEEEEE"
+            android:dividerHeight="1dp" />
+
+    </LinearLayout>
+
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent">
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical">
-            <ViewFlipper
-                android:id="@+id/view_flipper"
-                android:layout_width="match_parent"
-                android:layout_height="150dp"
-                android:layout_margin="12dp"/>
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Thực đơn hôm nay"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="#212121"
-                android:padding="12dp"/>
-            <ListView
-                android:id="@+id/lv_menu"
-                android:layout_width="match_parent"
-                android:layout_height="600dp"
-                android:divider="#EEEEEE"
-                android:dividerHeight="1dp"/>
-        </LinearLayout>
+
     </ScrollView>
 </LinearLayout>

@@ -11,7 +11,7 @@ public interface ApiService {
     @POST("api/register")
     Call<ApiResponse<Void>> register(@Body Map<String, String> body);
     @PUT("api/users/{username}")
-    Call<ApiResponse<Void>> updateUser(@Path("username") String username, @Body Map<String, String> body);
+
     @POST("api/orders")
     Call<ApiResponse<Map<String, Integer>>> createOrder(@Body Map<String, Object> body);
     @GET("api/orders/{username}")

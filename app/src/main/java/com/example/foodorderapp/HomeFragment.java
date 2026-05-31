@@ -96,7 +96,14 @@ public class HomeFragment extends Fragment {
                             ((TextView) convertView.findViewById(R.id.tv_name)).setText(item.getName());
                             ((TextView) convertView.findViewById(R.id.tv_price)).setText(fmt.format(item.getPrice()) + "đ");
                             ((TextView) convertView.findViewById(R.id.tv_desc)).setText(item.getDescription());
-
+                            ImageView ivFood = convertView.findViewById(R.id.iv_food);
+                            String imageName = item.getImageName();
+                            if (imageName != null && !imageName.isEmpty()) {
+                                int resId = getContext().getResources()
+                                        .getIdentifier(imageName, "drawable", getContext().getPackageName());
+                                if (resId != 0) ivFood.setImageResource(resId);
+                                else ivFood.setImageResource(R.drawable.food_default);
+                            }
                             return convertView;
                         }
                     };
